@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "cipilot"
+version = "1.0.0"
+description = "Lightweight CI/CD Pipeline Security Intelligent Audit Engine | 轻量级CI/CD流水线安全智能审计引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "CIPilot Team"}
+]
+keywords = ["ci-cd", "security", "audit", "github-actions", "gitlab-ci", "jenkins", "devsecops", "sast"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+cipilot = "cipilot.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/CIPilot"
+Repository = "https://github.com/gitstq/CIPilot"
+Issues = "https://github.com/gitstq/CIPilot/issues"
